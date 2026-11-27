@@ -21,7 +21,18 @@
 
 ---
 
-A Java SDK for mobile money payments in Tanzania, built on the [Snippe](https://snippe.sh) unified payments API. Supports M-Pesa, Airtel Money, HaloPesa, and Mixx by Yas — all through a single Bearer token and consistent builder API.
+**Take mobile money payments in Tanzania from Java without writing four different integrations.**
+
+Each Tanzanian network (M-Pesa, Airtel Money, HaloPesa, Mixx by Yas) has its own API, auth and quirks. This library gives
+you one builder API for all of them, on top of the [Snippe](https://snippe.sh) unified payments API, so a Java or Spring
+backend can charge a customer's phone or pay out to a wallet with a few lines of code.
+
+- **Collect (C2B):** send a USSD push to the customer's phone and get the result by webhook.
+- **Pay out (disbursement):** send money to a mobile wallet.
+- **Four networks, one API:** M-Pesa, Airtel Money, HaloPesa and Mixx by Yas with the same builders and responses.
+- **One credential:** a single Snippe Bearer token, no per-network contracts in your code.
+- **On Maven Central:** `com.kwawingu:kw-*-payment-impl`, Java 21, plain dependencies, no framework lock-in.
+- **Webhook-ready:** set a webhook URL per collection and track each payment with an idempotency-safe reference.
 
 ---
 
